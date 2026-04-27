@@ -1,1 +1,1 @@
-"Welcome to my Git activity" 
+"Welcome to my Git activity main homepage" 
